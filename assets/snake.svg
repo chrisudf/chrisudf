@@ -1036,8 +1036,8 @@
 <animate attributeName="fill" calcMode="discrete" values="#216e39;#0092b8;#000000;#000000" keyTimes="0;0.623201;0.631201;1" dur="33.36s" repeatCount="indefinite"/>
 <animate attributeName="fill-opacity" calcMode="discrete" values="1;1;0.055;0.055" keyTimes="0;0.623201;0.631201;1" dur="33.36s" repeatCount="indefinite"/>
 </rect>
-<rect x="762" y="106" width="11" height="11" rx="2" fill="#40c463" fill-opacity="1">
-<animate attributeName="fill" calcMode="discrete" values="#40c463;#0092b8;#000000;#000000" keyTimes="0;0.884442;0.892442;1" dur="33.36s" repeatCount="indefinite"/>
+<rect x="762" y="106" width="11" height="11" rx="2" fill="#216e39" fill-opacity="1">
+<animate attributeName="fill" calcMode="discrete" values="#216e39;#0092b8;#000000;#000000" keyTimes="0;0.884442;0.892442;1" dur="33.36s" repeatCount="indefinite"/>
 <animate attributeName="fill-opacity" calcMode="discrete" values="1;1;0.055;0.055" keyTimes="0;0.884442;0.892442;1" dur="33.36s" repeatCount="indefinite"/>
 </rect>
 </g>
